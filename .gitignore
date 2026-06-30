@@ -1,0 +1,4 @@
+.env
+*.log
+.termux_ai_token
+__pycache__/
